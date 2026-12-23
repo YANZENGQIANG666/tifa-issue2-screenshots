@@ -1,0 +1,152 @@
+# Viper log excerpt - Tifa 2.1.12 + VODKA 0.9.1, vehicle/extreme-distance test
+# full session 1175+ s, 16200+ lines; personal paths and bbox coords removed
+
+[   354.542] TIFA STREAM waiting for body pair elapsed_ms=187
+[   355.760] TIFA STREAM bound level=0 q=0 elapsed_ms=1406 distance=Some(0.0)
+[   432.577] TIFA STREAM bound level=0 q=0 elapsed_ms=78223 distance=Some(4.084532)
+[   454.299] TIFA RELOAD companion reason=streaming waiting for current pair
+[   455.188] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   455.190] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   455.191] TIFA MID384 host=5 HD=62 MID=61
+[   455.269] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   455.272] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   455.273] TIFA MID384 host=6 HD=199 MID=198
+[   455.387] TIFA STREAM bound level=1 q=0 elapsed_ms=101033 distance=Some(11.223312)
+[   517.921] TIFA RELOAD companion reason=streaming waiting for current pair
+[   518.797] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   518.798] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   518.799] TIFA MID384 host=5 HD=62 MID=61
+[   518.866] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   518.869] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   518.870] TIFA MID384 host=6 HD=199 MID=198
+[   518.973] TIFA STREAM bound level=1 q=0 elapsed_ms=164619 distance=Some(9.005213)
+[   618.311] TIFA STREAM bound level=0 q=0 elapsed_ms=263957 distance=Some(0.0)
+[   636.561] TIFA STREAM bound level=0 q=0 elapsed_ms=282207 distance=Some(1.4115597)
+[   656.894] TIFA LOD373 companion=true camera_m=Some(6.279662) farthest_m=6.28 distance=Some(3.8603065) vehicle=None req=[572,0,0,0] native_hd_mid_low=[572,0,0] tifa_hd_mid_low=[572,0,0] material_hosts=[143,143] refused=0 skin381=[286,0,0,0] skin_wait=0 skin_stale=0
+[   658.927] TIFA LOD373 companion=true camera_m=Some(3.7476509) farthest_m=6.40 distance=Some(1.9284885) vehicle=None req=[536,0,0,0] native_hd_mid_low=[536,0,0] tifa_hd_mid_low=[536,0,0] material_hosts=[134,134] refused=0 skin381=[268,0,0,0] skin_wait=0 skin_stale=0
+[   660.940] TIFA LOD373 companion=true camera_m=Some(3.6778831) farthest_m=3.68 distance=Some(2.184947) vehicle=None req=[584,0,0,0] native_hd_mid_low=[584,0,0] tifa_hd_mid_low=[584,0,0] material_hosts=[146,146] refused=0 skin381=[292,0,0,0] skin_wait=0 skin_stale=0
+[   662.945] TIFA LOD373 companion=true camera_m=Some(6.647166) farthest_m=6.65 distance=Some(3.3396385) vehicle=None req=[616,0,0,0] native_hd_mid_low=[616,0,0] tifa_hd_mid_low=[616,0,0] material_hosts=[154,154] refused=0 skin381=[308,0,0,0] skin_wait=0 skin_stale=0
+[   663.875] TIFA RELOAD companion reason=streaming waiting for current pair
+[   664.943] TIFA STREAM bound level=0 q=0 elapsed_ms=310589 distance=Some(8.403917)
+[   665.000] TIFA LOD373 companion=true camera_m=Some(1.8019044) farthest_m=1.80 distance=Some(8.691944) vehicle=None req=[0,0,0,0] native_hd_mid_low=[0,0,0] tifa_hd_mid_low=[0,0,0] material_hosts=[0,0] refused=0 skin381=[0,0,0,0] skin_wait=0 skin_stale=0
+[   665.640] TIFA RELOAD companion reason=streaming waiting for current pair
+[   666.514] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   666.515] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   666.516] TIFA MID384 host=5 HD=62 MID=61
+[   666.593] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   666.608] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   666.609] TIFA MID384 host=6 HD=199 MID=198
+[   666.737] TIFA STREAM bound level=1 q=0 elapsed_ms=312383 distance=Some(14.079682)
+[   667.049] TIFA LOD373 companion=true camera_m=Some(23.740005) farthest_m=23.74 distance=Some(14.904145) vehicle=None req=[0,70,0,0] native_hd_mid_low=[0,70,0] tifa_hd_mid_low=[0,70,0] material_hosts=[15,15] refused=0 skin381=[0,30,0,0] skin_wait=0 skin_stale=0
+[   669.086] TIFA LOD373 companion=true camera_m=Some(22.24363) farthest_m=24.84 distance=Some(13.958558) vehicle=None req=[0,98,428,0] native_hd_mid_low=[0,526,0] tifa_hd_mid_low=[0,526,0] material_hosts=[113,113] refused=0 skin381=[0,42,184,0] skin_wait=0 skin_stale=0
+[   671.102] TIFA LOD373 companion=true camera_m=Some(16.248898) farthest_m=21.93 distance=Some(7.2614665) vehicle=None req=[0,574,0,0] native_hd_mid_low=[0,574,0] tifa_hd_mid_low=[0,574,0] material_hosts=[127,127] refused=0 skin381=[0,254,0,0] skin_wait=0 skin_stale=0
+[   673.318] TIFA LOD373 companion=true camera_m=Some(3.991418) farthest_m=16.17 distance=Some(11.950236) vehicle=None req=[0,0,0,0] native_hd_mid_low=[0,0,0] tifa_hd_mid_low=[0,0,0] material_hosts=[0,0] refused=0 skin381=[0,0,0,0] skin_wait=0 skin_stale=0
+[   673.708] TIFA RELOAD companion reason=streaming waiting for current pair
+[   674.646] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   674.648] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   674.649] TIFA MID384 host=5 HD=62 MID=61
+[   674.723] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   674.726] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   674.728] TIFA MID384 host=6 HD=199 MID=198
+[   674.841] TIFA STREAM bound level=1 q=0 elapsed_ms=320487 distance=Some(18.419676)
+[   675.368] TIFA LOD373 companion=true camera_m=Some(28.627495) farthest_m=28.78 distance=Some(21.524511) vehicle=None req=[0,0,124,0] native_hd_mid_low=[0,124,0] tifa_hd_mid_low=[0,124,0] material_hosts=[27,27] refused=0 skin381=[0,0,54,0] skin_wait=0 skin_stale=0
+[   677.438] TIFA LOD373 companion=true camera_m=Some(22.037968) farthest_m=34.09 distance=Some(20.155441) vehicle=None req=[0,0,290,0] native_hd_mid_low=[0,290,0] tifa_hd_mid_low=[0,290,0] material_hosts=[63,63] refused=0 skin381=[0,0,126,0] skin_wait=0 skin_stale=0
+[   679.452] TIFA LOD373 companion=true camera_m=Some(19.972921) farthest_m=24.79 distance=Some(14.261068) vehicle=None req=[0,388,98,0] native_hd_mid_low=[0,486,0] tifa_hd_mid_low=[0,486,0] material_hosts=[106,106] refused=0 skin381=[0,170,42,0] skin_wait=0 skin_stale=0
+[   681.468] TIFA LOD373 companion=true camera_m=Some(8.5374565) farthest_m=19.67 distance=Some(6.8078327) vehicle=None req=[0,542,0,0] native_hd_mid_low=[0,542,0] tifa_hd_mid_low=[0,542,0] material_hosts=[131,131] refused=0 skin381=[0,262,0,0] skin_wait=0 skin_stale=0
+[   683.500] TIFA LOD373 companion=true camera_m=Some(4.4297028) farthest_m=7.97 distance=Some(13.433799) vehicle=None req=[0,0,0,0] native_hd_mid_low=[0,0,0] tifa_hd_mid_low=[0,0,0] material_hosts=[0,0] refused=0 skin381=[0,0,0,0] skin_wait=0 skin_stale=0
+[   684.519] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   684.520] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   684.521] TIFA MID384 host=5 HD=62 MID=61
+[   684.610] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   684.612] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   684.613] TIFA MID384 host=6 HD=199 MID=198
+[   685.528] TIFA LOD373 companion=true camera_m=Some(20.895823) farthest_m=20.90 distance=Some(27.236418) vehicle=None req=[0,0,0,0] native_hd_mid_low=[0,0,0] tifa_hd_mid_low=[0,0,0] material_hosts=[0,0] refused=0 skin381=[0,0,0,0] skin_wait=0 skin_stale=0
+[   686.778] TIFA RELOAD companion reason=streaming waiting for current pair
+[   687.718] TIFA STREAM waiting for body pair elapsed_ms=333360
+[   692.945] TIFA STREAM waiting for body pair elapsed_ms=338584
+[   696.024] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   696.026] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   696.027] TIFA MID384 host=5 HD=62 MID=61
+[   696.121] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   696.123] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   696.124] TIFA MID384 host=6 HD=199 MID=198
+[   696.287] TIFA STREAM bound level=1 q=0 elapsed_ms=341933 distance=Some(37.467033)
+[   696.345] TIFA LOD373 companion=true camera_m=Some(45.736458) farthest_m=45.74 distance=Some(37.184856) vehicle=None req=[0,0,14,0] native_hd_mid_low=[0,14,0] tifa_hd_mid_low=[0,14,0] material_hosts=[3,3] refused=0 skin381=[0,0,6,0] skin_wait=0 skin_stale=0
+[   698.347] TIFA LOD373 companion=true camera_m=Some(35.23534) farthest_m=45.35 distance=Some(26.69638) vehicle=None req=[0,0,448,0] native_hd_mid_low=[0,448,0] tifa_hd_mid_low=[0,448,0] material_hosts=[96,96] refused=0 skin381=[0,0,192,0] skin_wait=0 skin_stale=0
+[   700.362] TIFA LOD373 companion=true camera_m=Some(20.22439) farthest_m=35.01 distance=Some(29.96351) vehicle=None req=[0,0,154,0] native_hd_mid_low=[0,154,0] tifa_hd_mid_low=[0,154,0] material_hosts=[33,33] refused=0 skin381=[0,0,66,0] skin_wait=0 skin_stale=0
+[   702.396] TIFA LOD373 companion=true camera_m=Some(38.03169) farthest_m=38.03 distance=Some(48.319786) vehicle=None req=[0,0,0,0] native_hd_mid_low=[0,0,0] tifa_hd_mid_low=[0,0,0] material_hosts=[0,0] refused=0 skin381=[0,0,0,0] skin_wait=0 skin_stale=0
+[   703.134] TIFA RELOAD companion reason=streaming waiting for current pair
+[   703.805] TIFA STREAM waiting for body pair elapsed_ms=349446
+[   709.299] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   709.301] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   709.302] TIFA MID384 host=5 HD=62 MID=61
+[   709.381] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   709.383] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   709.384] TIFA MID384 host=6 HD=199 MID=198
+[   709.550] TIFA STREAM bound level=1 q=0 elapsed_ms=355196 distance=Some(36.75203)
+[   709.609] TIFA LOD373 companion=true camera_m=Some(44.147816) farthest_m=44.15 distance=Some(36.477222) vehicle=None req=[0,0,14,0] native_hd_mid_low=[0,14,0] tifa_hd_mid_low=[0,14,0] material_hosts=[3,3] refused=0 skin381=[0,0,6,0] skin_wait=0 skin_stale=0
+[   711.657] TIFA LOD373 companion=true camera_m=Some(33.075336) farthest_m=43.78 distance=Some(25.285269) vehicle=None req=[0,0,490,0] native_hd_mid_low=[0,490,0] tifa_hd_mid_low=[0,490,0] material_hosts=[105,105] refused=0 skin381=[0,0,210,0] skin_wait=0 skin_stale=0
+[   713.693] TIFA LOD373 companion=true camera_m=Some(22.274708) farthest_m=32.72 distance=Some(14.171175) vehicle=None req=[0,28,458,0] native_hd_mid_low=[0,486,0] tifa_hd_mid_low=[0,486,0] material_hosts=[105,105] refused=0 skin381=[0,12,198,0] skin_wait=0 skin_stale=0
+[   715.698] TIFA LOD373 companion=true camera_m=Some(9.891725) farthest_m=21.93 distance=Some(6.689257) vehicle=None req=[0,574,0,0] native_hd_mid_low=[0,574,0] tifa_hd_mid_low=[0,574,0] material_hosts=[133,133] refused=0 skin381=[0,266,0,0] skin_wait=0 skin_stale=0
+[   717.699] TIFA LOD373 companion=true camera_m=Some(2.80563) farthest_m=9.21 distance=Some(10.749798) vehicle=None req=[88,100,0,0] native_hd_mid_low=[88,100,0] tifa_hd_mid_low=[88,100,0] material_hosts=[47,47] refused=0 skin381=[44,50,0,0] skin_wait=0 skin_stale=0
+[   718.537] TIFA RELOAD companion reason=streaming waiting for current pair
+[   719.378] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   719.379] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   719.380] TIFA MID384 host=5 HD=62 MID=61
+[   719.471] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   719.474] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   719.475] TIFA MID384 host=6 HD=199 MID=198
+[   719.667] TIFA STREAM bound level=1 q=0 elapsed_ms=365313 distance=Some(25.099283)
+[   719.737] TIFA LOD373 companion=true camera_m=Some(25.713057) farthest_m=25.71 distance=Some(25.519072) vehicle=None req=[0,0,0,2] native_hd_mid_low=[0,0,2] tifa_hd_mid_low=[0,0,2] material_hosts=[1,1] refused=0 skin381=[0,0,0,2] skin_wait=0 skin_stale=0
+[   720.009] TIFA RELOAD companion reason=streaming waiting for current pair
+[   720.714] TIFA STREAM waiting for body pair elapsed_ms=366356
+[   721.019] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   721.021] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   721.022] TIFA MID384 host=5 HD=62 MID=61
+[   721.101] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   721.104] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   721.106] TIFA MID384 host=6 HD=199 MID=198
+[   721.250] TIFA STREAM bound level=1 q=0 elapsed_ms=366896 distance=Some(34.837364)
+[   721.814] TIFA LOD373 companion=true camera_m=Some(44.1226) farthest_m=44.94 distance=Some(36.910355) vehicle=None req=[0,0,112,0] native_hd_mid_low=[0,112,0] tifa_hd_mid_low=[0,112,0] material_hosts=[24,24] refused=0 skin381=[0,0,48,0] skin_wait=0 skin_stale=0
+[   723.843] TIFA LOD373 companion=true camera_m=Some(37.85756) farthest_m=44.82 distance=Some(28.91924) vehicle=None req=[0,0,448,0] native_hd_mid_low=[0,448,0] tifa_hd_mid_low=[0,448,0] material_hosts=[96,96] refused=0 skin381=[0,0,192,0] skin_wait=0 skin_stale=0
+[   725.849] TIFA LOD373 companion=true camera_m=Some(27.100054) farthest_m=37.55 distance=Some(18.021551) vehicle=None req=[0,0,554,0] native_hd_mid_low=[0,554,0] tifa_hd_mid_low=[0,554,0] material_hosts=[122,122] refused=0 skin381=[0,0,244,0] skin_wait=0 skin_stale=0
+[   727.879] TIFA LOD373 companion=true camera_m=Some(16.718752) farthest_m=26.83 distance=Some(7.2223926) vehicle=None req=[0,282,196,0] native_hd_mid_low=[0,478,0] tifa_hd_mid_low=[0,478,0] material_hosts=[103,103] refused=0 skin381=[0,122,84,0] skin_wait=0 skin_stale=0
+[   729.879] TIFA LOD373 companion=true camera_m=Some(11.975668) farthest_m=16.46 distance=Some(2.272373) vehicle=None req=[0,528,0,0] native_hd_mid_low=[0,528,0] tifa_hd_mid_low=[0,528,0] material_hosts=[132,132] refused=0 skin381=[0,264,0,0] skin_wait=0 skin_stale=0
+[   732.006] TIFA LOD373 companion=true camera_m=Some(8.9440775) farthest_m=11.84 distance=Some(1.2901168) vehicle=Some(ab8a9425d879b1c4) req=[16,0,0,0] native_hd_mid_low=[16,0,0] tifa_hd_mid_low=[16,0,0] material_hosts=[4,4] refused=0 skin381=[8,0,0,0] skin_wait=0 skin_stale=0
+[   734.051] TIFA LOD373 companion=true camera_m=Some(8.267222) farthest_m=8.90 distance=Some(1.2900157) vehicle=Some(ab8a9425d879b1c4) req=[512,0,0,0] native_hd_mid_low=[512,0,0] tifa_hd_mid_low=[512,0,0] material_hosts=[128,128] refused=0 skin381=[256,0,0,0] skin_wait=0 skin_stale=0
+[   826.382] TIFA RELOAD companion reason=streaming waiting for current pair
+[   827.569] TIFA STREAM bound level=0 q=0 elapsed_ms=473215 distance=Some(1.2900325)
+[   850.712] TIFA RELOAD companion reason=streaming waiting for current pair
+[   851.782] TIFA STREAM bound level=0 q=0 elapsed_ms=497428 distance=Some(1.2900325)
+[   861.473] TIFA RELOAD companion reason=streaming waiting for current pair
+[   862.493] TIFA STREAM bound level=0 q=0 elapsed_ms=508139 distance=Some(1.2900325)
+[   872.318] TIFA RELOAD companion reason=streaming waiting for current pair
+[   873.401] TIFA STREAM companion pair changed during install level=0
+[   874.346] TIFA STREAM bound level=0 q=0 elapsed_ms=519992 distance=Some(1.2900325)
+[   893.480] TIFA RELOAD companion reason=streaming waiting for current pair
+[   894.593] TIFA STREAM bound level=0 q=0 elapsed_ms=540239 distance=Some(1.2900325)
+[   945.426] TIFA LOD373 companion=true camera_m=Some(3.1198266) farthest_m=3.12 distance=Some(1.0829072) vehicle=None req=[456,0,0,0] native_hd_mid_low=[456,0,0] tifa_hd_mid_low=[456,0,0] material_hosts=[114,114] refused=0 skin381=[228,0,0,0] skin_wait=0 skin_stale=0
+[   947.446] TIFA LOD373 companion=true camera_m=Some(3.1188705) farthest_m=3.13 distance=Some(1.0829072) vehicle=None req=[480,0,0,0] native_hd_mid_low=[480,0,0] tifa_hd_mid_low=[480,0,0] material_hosts=[120,120] refused=0 skin381=[240,0,0,0] skin_wait=0 skin_stale=0
+[   949.464] TIFA LOD373 companion=true camera_m=Some(3.9459958) farthest_m=3.95 distance=Some(1.8573272) vehicle=None req=[416,0,0,0] native_hd_mid_low=[416,0,0] tifa_hd_mid_low=[416,0,0] material_hosts=[104,104] refused=0 skin381=[208,0,0,0] skin_wait=0 skin_stale=0
+[   951.512] TIFA LOD373 companion=true camera_m=Some(7.787439) farthest_m=7.79 distance=Some(5.682231) vehicle=None req=[572,0,0,0] native_hd_mid_low=[572,0,0] tifa_hd_mid_low=[572,0,0] material_hosts=[143,143] refused=0 skin381=[286,0,0,0] skin_wait=0 skin_stale=0
+[   952.960] TIFA RELOAD companion reason=streaming waiting for current pair
+[   953.817] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   953.818] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   953.819] TIFA MID384 host=5 HD=62 MID=61
+[   953.903] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   953.905] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   953.906] TIFA MID384 host=6 HD=199 MID=198
+[   954.068] TIFA STREAM bound level=1 q=0 elapsed_ms=599714 distance=Some(10.572419)
+[   954.138] TIFA LOD373 companion=true camera_m=Some(12.738255) farthest_m=12.74 distance=Some(10.680791) vehicle=None req=[0,12,0,0] native_hd_mid_low=[0,12,0] tifa_hd_mid_low=[0,12,0] material_hosts=[3,3] refused=0 skin381=[0,6,0,0] skin_wait=0 skin_stale=0
+[   956.171] TIFA LOD373 companion=true camera_m=Some(17.202147) farthest_m=17.20 distance=Some(15.169537) vehicle=None req=[0,404,0,0] native_hd_mid_low=[0,404,0] tifa_hd_mid_low=[0,404,0] material_hosts=[100,100] refused=0 skin381=[0,200,0,0] skin_wait=0 skin_stale=0
+[   958.191] TIFA LOD373 companion=true camera_m=Some(21.641771) farthest_m=21.64 distance=Some(19.576605) vehicle=None req=[0,330,0,0] native_hd_mid_low=[0,330,0] tifa_hd_mid_low=[0,330,0] material_hosts=[66,66] refused=0 skin381=[0,132,0,0] skin_wait=0 skin_stale=0
+[  1170.675] TIFA LOD373 companion=true camera_m=Some(4.545787) farthest_m=4.55 distance=Some(1.1676216) vehicle=None req=[528,0,0,0] native_hd_mid_low=[528,0,0] tifa_hd_mid_low=[528,0,0] material_hosts=[132,132] refused=0 skin381=[264,0,0,0] skin_wait=0 skin_stale=0
+[  1172.688] TIFA LOD373 companion=true camera_m=Some(4.5395846) farthest_m=4.59 distance=Some(1.1676216) vehicle=None req=[528,0,0,0] native_hd_mid_low=[528,0,0] tifa_hd_mid_low=[528,0,0] material_hosts=[132,132] refused=0 skin381=[264,0,0,0] skin_wait=0 skin_stale=0
+[  1174.716] TIFA LOD373 companion=true camera_m=Some(13.23564) farthest_m=13.25 distance=Some(1.1676216) vehicle=None req=[516,36,4,8] native_hd_mid_low=[516,40,8] tifa_hd_mid_low=[516,16,8] material_hosts=[135,135] refused=24 skin381=[258,6,2,4] skin_wait=0 skin_stale=0
+[  1174.744] TIFA RELOAD companion reason=streaming waiting for current pair
+[  1175.741] TIFA STREAM bound level=0 q=0 elapsed_ms=821387 distance=Some(1.1676216)
+[  1176.759] TIFA LOD373 companion=true camera_m=Some(12.548443) farthest_m=12.97 distance=Some(1.1676216) vehicle=None req=[0,276,0,0] native_hd_mid_low=[0,276,0] tifa_hd_mid_low=[0,276,0] material_hosts=[69,69] refused=0 skin381=[0,138,0,0] skin_wait=0 skin_stale=0
+[  1178.784] TIFA LOD373 companion=true camera_m=Some(11.766718) farthest_m=12.53 distance=Some(1.1676216) vehicle=None req=[352,348,0,0] native_hd_mid_low=[352,348,0] tifa_hd_mid_low=[352,348,0] material_hosts=[175,175] refused=0 skin381=[176,174,0,0] skin_wait=0 skin_stale=0
+[  1180.811] TIFA LOD373 companion=true camera_m=Some(10.960529) farthest_m=11.72 distance=Some(1.1676216) vehicle=None req=[616,0,0,0] native_hd_mid_low=[616,0,0] tifa_hd_mid_low=[616,0,0] material_hosts=[154,154] refused=0 skin381=[308,0,0,0] skin_wait=0 skin_stale=0
+[  1182.851] TIFA LOD373 companion=true camera_m=Some(10.169833) farthest_m=10.95 distance=Some(1.1676216) vehicle=None req=[612,0,0,0] native_hd_mid_low=[612,0,0] tifa_hd_mid_low=[612,0,0] material_hosts=[153,153] refused=0 skin381=[306,0,0,0] skin_wait=0 skin_stale=0
+[  1184.852] TIFA LOD373 companion=true camera_m=Some(9.407458) farthest_m=10.16 distance=Some(1.1676216) vehicle=None req=[588,0,0,0] native_hd_mid_low=[588,0,0] tifa_hd_mid_low=[588,0,0] material_hosts=[147,147] refused=0 skin381=[294,0,0,0] skin_wait=0 skin_stale=0
