@@ -1,0 +1,105 @@
+# Sanitized TIFA lines - Tifa 2.1.17 + VODKA 0.9.2 test session (reconstructed from launcher.log; viper.log was overwritten by the outfit-persistence session)
+# session start 2026-12-26T19:44:55Z; personal paths and bbox coords removed
+
+[    32.285] TIFA READY V2.1.17-HD LOD389 OUTFIT390 DETAIL391 PRECISION392 SHADOW388 POSTURE387 FAR386 MID385 SOURCE384 MID384 ROLE383 IMPACT382 SKIN381 companion / FACE380 companion / WAIST379 FOOT375 LOD373 companion / HAIR372 ponytail band / HAIR370 empty native cap / HAIR369 body-owned strand visibility / HAIR367 joint back/arm contact / ARM365 native skin / HAIR365 VIEW362 PgUp/PgDn 12 outfits local Lucia only, player and companion, data=...
+[    34.670] TIFA STREAM waiting for body pair elapsed_ms=53
+[    35.732] TIFA STREAM bound level=0 q=0 elapsed_ms=1115 distance=Some(0.0)
+[   126.253] TIFA OUTFIT390 save layer=1 ok=true
+[   126.938] TIFA OUTFIT390 save layer=2 ok=true
+[   127.520] TIFA OUTFIT390 save layer=3 ok=true
+[   128.044] TIFA OUTFIT390 save layer=4 ok=true
+[   128.752] TIFA OUTFIT390 save layer=5 ok=true
+[   129.519] TIFA OUTFIT390 save layer=6 ok=true
+[   152.908] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   153.025] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   153.025] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   153.025] TIFA MID384 host=5 HD=62 MID=61
+[   153.086] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   153.087] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   153.087] TIFA MID384 host=6 HD=199 MID=198
+[   153.147] TIFA LOD389 level=1 cached_parts=0 prepare_us=234012 guard_us=12057 reuse=false
+[   153.151] TIFA STREAM bound level=1 q=0 elapsed_ms=118534 distance=Some(10.814951)
+[   154.218] TIFA FAR386 reuse CPU pair level=0
+[   154.223] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   154.287] TIFA LOD389 level=0 cached_parts=0 prepare_us=57775 guard_us=15899 reuse=true
+[   155.112] TIFA RELOAD companion reason=streaming waiting for current pair
+[   155.231] TIFA FAR386 reuse CPU pair level=1
+[   155.232] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   155.294] TIFA LOD389 level=1 cached_parts=2 prepare_us=47022 guard_us=18864 reuse=true
+[   155.304] TIFA STREAM bound level=1 q=0 elapsed_ms=120687 distance=Some(8.852187)
+[   157.608] TIFA FAR386 reuse CPU pair level=0
+[   157.608] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   157.672] TIFA LOD389 level=0 cached_parts=2 prepare_us=48667 guard_us=18433 reuse=true
+[   170.290] TIFA RELOAD companion reason=streaming waiting for current pair
+[   170.373] TIFA FAR386 reuse CPU pair level=1
+[   170.373] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   170.447] TIFA LOD389 level=1 cached_parts=2 prepare_us=47459 guard_us=28274 reuse=true
+[   170.458] TIFA STREAM bound level=1 q=0 elapsed_ms=135841 distance=Some(9.242045)
+[   172.922] TIFA FAR386 reuse CPU pair level=0
+[   172.922] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   172.993] TIFA LOD389 level=0 cached_parts=2 prepare_us=50800 guard_us=23393 reuse=true
+[   178.552] TIFA RELOAD companion reason=streaming waiting for current pair
+[   178.633] TIFA FAR386 reuse CPU pair level=1
+[   178.633] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   178.682] TIFA LOD389 level=1 cached_parts=2 prepare_us=40772 guard_us=11375 reuse=true
+[   178.694] TIFA STREAM bound level=1 q=0 elapsed_ms=144077 distance=Some(9.105577)
+[   207.461] TIFA FAR386 reuse CPU pair level=0
+[   207.461] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   207.510] TIFA LOD389 level=0 cached_parts=2 prepare_us=37422 guard_us=14802 reuse=true
+[   208.916] TIFA RELOAD companion reason=streaming waiting for current pair
+[   209.025] TIFA FAR386 reuse CPU pair level=1
+[   209.025] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   209.075] TIFA LOD389 level=1 cached_parts=2 prepare_us=34177 guard_us=18497 reuse=true
+[   209.080] TIFA STREAM bound level=1 q=0 elapsed_ms=174463 distance=Some(8.020314)
+[   213.870] TIFA FAR386 reuse CPU pair level=0
+[   213.871] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   213.908] TIFA LOD389 level=0 cached_parts=2 prepare_us=27370 guard_us=12386 reuse=true
+[   216.600] TIFA RELOAD companion reason=streaming waiting for current pair
+[   216.675] TIFA FAR386 reuse CPU pair level=1
+[   216.675] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   216.722] TIFA LOD389 level=1 cached_parts=2 prepare_us=38413 guard_us=9946 reuse=true
+[   216.726] TIFA STREAM bound level=1 q=0 elapsed_ms=182109 distance=Some(14.740332)
+[   242.295] TIFA FAR386 reuse CPU pair level=0
+[   242.295] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   242.340] TIFA LOD389 level=0 cached_parts=2 prepare_us=37489 guard_us=10059 reuse=true
+[   276.798] TIFA RELOAD companion reason=streaming waiting for current pair
+[   276.904] TIFA FAR386 reuse CPU pair level=1
+[   276.905] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   276.950] TIFA LOD389 level=1 cached_parts=2 prepare_us=40806 guard_us=8134 reuse=true
+[   276.954] TIFA STREAM bound level=1 q=0 elapsed_ms=242337 distance=Some(1.8141626)
+[   278.988] TIFA FAR386 reuse CPU pair level=0
+[   278.988] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   279.030] TIFA LOD389 level=0 cached_parts=2 prepare_us=34235 guard_us=8887 reuse=true
+[   298.050] TIFA RELOAD companion reason=streaming waiting for current pair
+[   298.126] TIFA FAR386 reuse CPU pair level=1
+[   298.126] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   298.161] TIFA LOD389 level=1 cached_parts=2 prepare_us=31955 guard_us=5487 reuse=true
+[   298.165] TIFA STREAM bound level=1 q=0 elapsed_ms=263548 distance=Some(1.8973808)
+[   299.122] TIFA FAR386 reuse CPU pair level=0
+[   299.122] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   299.152] TIFA LOD389 level=0 cached_parts=2 prepare_us=25360 guard_us=5817 reuse=true
+[   319.557] TIFA RELOAD companion reason=streaming waiting for current pair
+[   319.670] TIFA FAR386 reuse CPU pair level=1
+[   319.670] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   319.702] TIFA LOD389 level=1 cached_parts=2 prepare_us=28656 guard_us=5627 reuse=true
+[   319.706] TIFA STREAM bound level=1 q=0 elapsed_ms=285089 distance=Some(3.6665013)
+[   322.789] TIFA FAR386 reuse CPU pair level=0
+[   322.789] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   322.825] TIFA LOD389 level=0 cached_parts=2 prepare_us=33105 guard_us=4043 reuse=true
+[   366.153] TIFA RELOAD companion reason=streaming waiting for current pair
+[   366.226] TIFA FAR386 reuse CPU pair level=1
+[   366.227] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   366.261] TIFA LOD389 level=1 cached_parts=2 prepare_us=32957 guard_us=4165 reuse=true
+[   366.264] TIFA STREAM bound level=1 q=0 elapsed_ms=331647 distance=Some(9.70352)
+[   419.546] TIFA FAR386 reuse CPU pair level=0
+[   419.546] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   419.567] TIFA LOD389 level=0 cached_parts=2 prepare_us=19768 guard_us=2880 reuse=true
+[   486.987] TIFA RELOAD companion reason=streaming waiting for current pair
+[   487.074] TIFA FAR386 reuse CPU pair level=1
+[   487.075] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   487.100] TIFA LOD389 level=1 cached_parts=2 prepare_us=22544 guard_us=4030 reuse=true
+[   487.102] TIFA STREAM bound level=1 q=0 elapsed_ms=452485 distance=Some(7.3848023)
+[   521.905] TIFA FAR386 reuse CPU pair level=0
+[   521.905] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   521.938] TIFA LOD389 level=0 cached_parts=2 prepare_us=26363 guard_us=7740 reuse=true
+[   533.876] TIFA STREAM bound level=0 q=0 elapsed_ms=499259 distance=Some(0.0)
